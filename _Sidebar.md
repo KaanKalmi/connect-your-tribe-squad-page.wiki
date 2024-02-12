@@ -1,0 +1,5 @@
+### [Introductie](https://github.com/KaanKalmi/connect-your-tribe-squad-page/wiki)
+### [Stand ups](https://github.com/KaanKalmi/connect-your-tribe-squad-page/wiki/Stand-up-besprekingen)
+### [Annelinde](https://github.com/KaanKalmi/connect-your-tribe-squad-page/wiki/Annelinde)
+### [Damian](https://github.com/KaanKalmi/connect-your-tribe-squad-page/wiki/Damian)
+### [Kaan](https://github.com/KaanKalmi/connect-your-tribe-squad-page/wiki/Kaan)
