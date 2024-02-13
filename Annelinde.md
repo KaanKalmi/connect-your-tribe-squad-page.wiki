@@ -1,4 +1,4 @@
-Link naar mijn eigen Wiki: https://github.com/annelinderaadsheer/connect-your-tribe-squad-page/wiki
+Link naar mijn eigen Wiki: https://github.com/annelinderaadsheer/connect-your-tribe-squad-page/wiki.
 
 
 # Schetsen
