@@ -15,6 +15,7 @@ Deze opdracht is done als:
 
 # Analyseren
 <img src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/7a8b1e0d-a65f-4dbf-8111-eecb18f6cb73" height=450px>
+<img src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/5d1cdcdc-05fb-4edf-8220-751030c14677" height=450px>
 
 # Ontwerpen
 <img src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/7137642b-aded-45e8-801e-38d524da7588" height=450px>
