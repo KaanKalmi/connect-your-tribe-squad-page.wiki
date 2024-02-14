@@ -18,6 +18,7 @@ Deze opdracht is done als:
 
 # Ontwerpen
 <img src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/7137642b-aded-45e8-801e-38d524da7588" height=450px>
+<img src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/3a1bed96-3026-4e0b-8729-85c678e981c9" height=450px>
 
 # Bouwen
 # Testen
