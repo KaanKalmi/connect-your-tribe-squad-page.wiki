@@ -1,4 +1,4 @@
-# 9 Februari 2024
+# 12 Februari 2024
 ## Analyseren
 
 Voor deze opdracht moeten we een squadpage maken met een groepje, hierbij moeten we ook werken met databases. Het idee is dat we page gaan maken voor alle huidige squads (inclusief de 2e jaars). Daarbij gaan we ook gebruik maken van een meerdere filters zodat we mensen kunnen sorteren op: Geslacht, naam, GitHub en provincie. 
@@ -28,7 +28,9 @@ Ik heb dit idee ook even voorgesteld in de discussions binnen GitHub, hieronder 
 
 
 
-# 10 Februari 2024
-# 11 Februari 2024
-# 12 Februari 2024
 # 13 Februari 2024
+
+
+# 14 Februari 2024
+# 15 Februari 2024
+# 16 Februari 2024
