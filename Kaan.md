@@ -24,6 +24,7 @@ Deze opdracht is done als:
 ### Moodboard
 
 <img width="597" alt="Scherm­afbeelding 2024-02-14 om 11 20 38" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144004885/090f89fb-f5b2-4d91-b2e5-3eaeb0e65fe3">
+
 # Bouwen
 # Testen
 # Integreren
