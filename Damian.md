@@ -30,7 +30,43 @@ Ik heb dit idee ook even voorgesteld in de discussions binnen GitHub, hieronder 
 
 # 13 Februari 2024
 
+## Ontwerpen
+
+Ook hebben we op deze dag weer verschillende ontwerpen gemaakt en dan voornamelijk van het filtersysteem dat we willen gaan gebruiken. Op de pagina komen 4 kolommen voor de desktop versie, en voor de mobile versie 2 rijen van 2. Hieronder heb ik er een schets van neergezet:
+
+
 
 # 14 Februari 2024
+
+## Analyseren
+
+### Uitleg filteren/sorteren
+
+Op deze dag kregen we veel uitleg over hoe je kan filteren en sorteren van heel veel data die je krijgt. Dit kan je bijvoorbeeld al doen door op de url van de api sort te gebruiken. Hiermee is het bijvoorbeeld mogelijk om op squad, naam of andere dingen te sorteren. Deze uitleg kon ik goed gebruiken voor ons eigen filtersysteem. 
+
+### JS Essentials
+
+Daarnaast kregen we ook nog uitleg over het gebruik van Javascript. Dit ging bijvoorbeeld over hoe je loops kan gebruiken. En over het namen geven van elementen binnen javascript. Hiervan heb ik ook aantekeningen gemaakt en deze heb ik hieronder toegevoegd:
+
+
+
+## Ontwerpen
+
+Ook woensdag is er weer ontworpen. Zo hebben we met het groepje een design uitgekozen met een ruimte thema. Daarbij gaan we verschillende vector images gebruiken op het kaartje. Ook hebben we nog een moodboard gemaakt met wat inspiratie en een kleurenpallet. Ik heb de schets en het moodboard hieronder ingevoegd:
+
+
+
+## Bouwen
+
+Tenslotte heb ik ook al wat gebouwd. Het eerste is een knop zodat je tussen de verschillende squads kan wisselen, ik heb hierbij wel de hulp van codepen gebruikt aangezien ik niet wist hoe je dit moest maken. Er zijn wel veel dingen aangepast zodat het natuurlijk niet hetzelfde is. Ook heb ik al een filtersysteem gebouwd. tot nu toe is dat alleen HTML en CSS want een connectie maken met de data doen we op een later moment. 
+
 # 15 Februari 2024
+
+## Bouwen 
+
+Op donderdag ben ik even naar school geweest om verder te werken aan de squad wissel knoppen en de filters. Ik ben verder gegaan met het responsive maken van deze dingen en nu werken ze ook op tablets en kleinere laptops. Daarnaast hebben ze ook de juiste kleuren die we gaan gebruiken. 
+
+Tenslotte heb ik de filters met javascript aangepast zodat je er nu ook meerder kan selecteren, hieronder heb ik daar een foto van ingevoegd:
+
+
 # 16 Februari 2024
