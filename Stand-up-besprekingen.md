@@ -6,5 +6,6 @@
 - [Team canvas](https://miro.com/app/board/uXjVNuPGq-E=/)
 
 ## Stand up 14/02
-- 
+- Iedereen werkt in zijn eigen branche en maakt onderdelen van de template voor vrijdag, hierbij maakt Kaan de main template met alle fotos erin, Damian maakt de header en Annelinde de filter dropdown.
+- Hierna mergen we alle onderdelen met elkaar en doen we een review van de code om te kijken of het beter gecodeert kan worden, vervolgens 
 ## Stand up 16/02
