@@ -69,4 +69,20 @@ Op donderdag ben ik even naar school geweest om verder te werken aan de squad wi
 Tenslotte heb ik de filters met javascript aangepast zodat je er nu ook meerder kan selecteren, hieronder heb ik daar een foto van ingevoegd:
 
 
-# 16 Februari 2024
+# 22 Februari 2024
+
+## Bouwen
+
+In de vakantie ben ik begonnen met het bouwen van een preloader voor onze squadpage. Om een beetje in het ruimte thema te blijven heb ik gekozen voor een raket die naar de ruimte gaat. Hier heb ik ook nog een 'counter' neergezet zodat de squadpagina ook inlaadt als er de 100% is bereikt. 
+
+Voor het animeren heb ik veel gebruik gemaakt van keyframes zodat de sterren, raket en aarde kunnen bewegen. De plaatjes van de raket en aarde heb ik door een AI laten genereren. 
+
+Hieronder heb ik een video van de preloader neergezet:
+
+
+https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/4cfc0188-81fc-4c86-b2b0-b166a27daea0
+
+
+
+
+
