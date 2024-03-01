@@ -118,7 +118,7 @@ Hieronder heb ik een hele kleine schets ingevoegd van wat ons plan was.
 
 Het bouwen ervan was erg lastig. Dit kwam omdat er steeds wat dingen kapot gingen na het klikken. Bijvoorbeeld als mensen geen custom JSON hebben ingevuld. Met wat extra hulp is het uiteindelijk wel gelukt om ze werkend te krijgen. Hieronder heb ik een stukje van die code ingevoegd:
 
-
+https://github.com/KaanKalmi/connect-your-tribe-squad-page/blob/bb78f79ca63ea0e4b8e16e0a8fe3151e8aa1c73b/public/script.js#L24-L48
 
 
 # 1 Maart
