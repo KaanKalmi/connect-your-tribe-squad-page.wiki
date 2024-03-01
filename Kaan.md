@@ -29,5 +29,11 @@ EJS is een manier om websites te maken met behulp van JavaScript. Je kunt stukje
 ### Week 1:
 In week 1 heb ik meerendeels de design zitten bedenken en de indeling dat ik wil, hierbij heb ik de indeling ook afgemaakt en responsive gemaakt op alle devices. Wat nu nog gedaan moet worden is alles goed laten werken en kijken welke interacties we erin kunnen implementeren.
 
+### Week 2:
+In week 2 ben ik voornamelijk bezig geweest met de sorteer en filtreer systeem, hierbij probeerde ik telkens de custom data te gebruiken maar het lukte me alleen voor de fallback avatar voor mensen zonder avatar. De leeftijd en geslacht inladen lukte mij niet (vandaar overal N/A). Daarnaast heb ik wat uitleg gegeven aan Annelinde en geholpen met de CSS.
+ 
 # Testen
+Teveel errors gehad met undefined variables en parsing om te noteren (alleen gister had ik al continu errors voor 3 uur lang)
+
 # Integreren
+Cyclic.sh gebruikt, gewoon installeren op de repo en dan publishen via cyclic.sh link copy pasten naar de github page link
