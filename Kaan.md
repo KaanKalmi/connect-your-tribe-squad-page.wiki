@@ -39,4 +39,5 @@ Teveel errors gehad met undefined variables en parsing om te noteren (alleen gis
 Cyclic.sh gebruikt, gewoon installeren op de repo en dan publishen via cyclic.sh link copy pasten naar de github page link
 
 # Werkwijze
-![IMG_5264](https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/a7e841cb-cd06-4883-9557-160b0621dfab)
+![IMG_5264](https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/5d1cf42b-399d-490a-9f3e-5040ac8a0d33)
+
