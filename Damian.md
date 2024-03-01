@@ -98,8 +98,13 @@ Hieronder heb ik een hele kleine schets ingevoegd van wat ons plan was.
 Het bouwen ervan was erg lastig. Dit kwam omdat er steeds wat dingen kapot gingen na het klikken. Bijvoorbeeld als mensen geen custom JSON hebben ingevuld. Met wat extra hulp is het uiteindelijk wel gelukt om ze werkend te krijgen. Hieronder heb ik een stukje van die code ingevoegd:
 
 
+# 1 Maart
 
+## Analyseren
 
+Roadmap:
 
+Op deze dag hebben we ook nog een roadmap gemaakt hierin staat alles beschreven wat de afgelopen weken is gemaakt en op welk moment. En dit weer verdeeld over de 5 cycles. Ik heb deze roadmap hieronder ingevoegd: 
+![IMG_4534](https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/c8e0efeb-6472-4bc8-95a1-cef75265d8be)
 
 
