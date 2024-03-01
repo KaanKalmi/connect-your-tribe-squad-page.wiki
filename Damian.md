@@ -26,6 +26,17 @@ Daarnaast ook nog een 'anders' voor de andere provincies. Het is nog mogelijk da
 
 Ik heb dit idee ook even voorgesteld in de discussions binnen GitHub, hieronder heb ik een link daarvan neergezet en de 6 schetsen:
 
+<img width="526" alt="304377109-4c4f00a3-78c2-4e0c-986e-6af6de91b193" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/ad1652cd-2368-4f1b-b200-9d27f44d61de">
+<img width="552" alt="304377043-998aee96-8f76-475e-9c5f-195ee05d1465" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/2a236c91-0543-4c6b-bcc6-9684f72373c7">
+
+
+
+
+
+
+
+
+https://github.com/KaanKalmi/connect-your-tribe-squad-page/discussions
 
 
 # 13 Februari 2024
@@ -36,7 +47,10 @@ Ook hebben we op deze dag weer verschillende ontwerpen gemaakt en dan voornameli
 
 
 
+
 # 14 Februari 2024
+<img width="591" alt="304373312-8fe03599-6a2a-4ec4-b512-17ef2c2606f8" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/dba678ea-1881-4414-90b2-1e260eadd3f8">
+
 
 ## Analyseren
 
@@ -54,6 +68,10 @@ Daarnaast kregen we ook nog uitleg over het gebruik van Javascript. Dit ging bij
 
 Ook woensdag is er weer ontworpen. Zo hebben we met het groepje een design uitgekozen met een ruimte thema. Daarbij gaan we verschillende vector images gebruiken op het kaartje. Ook hebben we nog een moodboard gemaakt met wat inspiratie en een kleurenpallet. Ik heb de schets en het moodboard hieronder ingevoegd:
 
+<img width="597" alt="304700253-5e6a0f71-60f7-4c24-991d-07cd93c45805" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/858e5fc2-baea-40ae-b6d6-89073963fa88">
+
+
+<img width="585" alt="307767792-422ed7c6-7e8c-4ba0-817f-e6c275330a9d" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/d6cfac48-ac2e-4233-8477-2be27f358bf4">
 
 
 ## Bouwen
@@ -67,6 +85,9 @@ Tenslotte heb ik ook al wat gebouwd. Het eerste is een knop zodat je tussen de v
 Op donderdag ben ik even naar school geweest om verder te werken aan de squad wissel knoppen en de filters. Ik ben verder gegaan met het responsive maken van deze dingen en nu werken ze ook op tablets en kleinere laptops. Daarnaast hebben ze ook de juiste kleuren die we gaan gebruiken. 
 
 Tenslotte heb ik de filters met javascript aangepast zodat je er nu ook meerder kan selecteren, hieronder heb ik daar een foto van ingevoegd:
+
+<img width="1284" alt="Scherm­afbeelding 2024-03-01 om 12 29 34" src="https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/e3c38ac2-1907-42f2-90fa-a06806fb19d8">
+
 
 
 # 22 Februari 2024
@@ -96,6 +117,8 @@ Hieronder heb ik een hele kleine schets ingevoegd van wat ons plan was.
 ## Bouwen
 
 Het bouwen ervan was erg lastig. Dit kwam omdat er steeds wat dingen kapot gingen na het klikken. Bijvoorbeeld als mensen geen custom JSON hebben ingevuld. Met wat extra hulp is het uiteindelijk wel gelukt om ze werkend te krijgen. Hieronder heb ik een stukje van die code ingevoegd:
+
+
 
 
 # 1 Maart
