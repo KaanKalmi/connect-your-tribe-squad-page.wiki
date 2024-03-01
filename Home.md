@@ -10,7 +10,7 @@ Deze opdracht is done als:
 - [x] Je website is online gepubliceerd
 - [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je iteratieve werkwijze is gedocumenteerd in de Wiki
 - [x] Je hebt comments in je Node-code waarmee de code is uitgelegd
-- [ ] Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
+- [x] Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 - [x] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
 
 ## Groep:
