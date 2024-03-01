@@ -85,4 +85,21 @@ https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144007686/4cfc
 
 
 
+# 26 Februari 
+
+## Ontwerpen
+
+Na de vakantie kregen we meteen weer een nieuwe opdracht om te oefenen met data. Wij hebben ervoor gekozen om een emoji button te maken met een counter. Dus als er een persoon op zou klikken dan veranderd de hoeveelheid binnen de JSON. 
+
+Hieronder heb ik een hele kleine schets ingevoegd van wat ons plan was. 
+
+## Bouwen
+
+Het bouwen ervan was erg lastig. Dit kwam omdat er steeds wat dingen kapot gingen na het klikken. Bijvoorbeeld als mensen geen custom JSON hebben ingevuld. Met wat extra hulp is het uiteindelijk wel gelukt om ze werkend te krijgen. Hieronder heb ik een stukje van die code ingevoegd:
+
+
+
+
+
+
 
