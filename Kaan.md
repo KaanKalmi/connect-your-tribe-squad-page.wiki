@@ -40,4 +40,4 @@ Cyclic.sh gebruikt, gewoon installeren op de repo en dan publishen via cyclic.sh
 
 # Werkwijze
 ![IMG_5264](https://github.com/KaanKalmi/connect-your-tribe-squad-page/assets/144000125/5d1cf42b-399d-490a-9f3e-5040ac8a0d33)
-> NOTE: Ik heb best lineair gewerkt, er was niks iteratiefs naast bouwen waarbij ik dus tijdens de workshop kill your darlings een nieuwe site heb gebouwt!
+
